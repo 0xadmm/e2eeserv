@@ -1,6 +1,10 @@
 ### Serveur de stockage de fichier Rust End-to-End Post-Quantic Encryption Zero Knwonledge Zero metadata
 
 
+
+Template de serveur de fichier simple HTTP : https://github.com/wiresock/simple-file-server
+
+
 ## Features à ajouter : 
 
 - Connection HTTPS TLS 1.3 post quantique 
